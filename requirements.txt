@@ -1,0 +1,14 @@
+# Core dependencies
+ultralytics>=8.0.0
+Pillow>=9.0
+numpy>=1.23
+
+# CLIP explanation layer
+open-clip-torch>=2.20.0
+
+# Web frontend
+streamlit>=1.30.0
+
+# PyTorch (CPU)
+torch
+torchvision

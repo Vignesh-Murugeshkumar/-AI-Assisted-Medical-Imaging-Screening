@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Datasets (too large for git)
+bone/
+braintumor/
+skin/
+
+# Trained model weights
+runs/
+*.pt
+
+# Uploaded files & generated reports
+uploads/
+reports/
+
+# Archives
+*.zip
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Sample output
+sample_report_output.txt
